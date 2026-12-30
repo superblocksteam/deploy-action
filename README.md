@@ -1,6 +1,6 @@
 # deploy-action
 
-This repo contains the GitHub Action that can be used to deploy Superblocks resources from a connected GitHub repo to Superblocks.
+This GitHub Action deploys resources from a connected GitHub repo to Prod AI.
 
 See the [Source Control documentation](https://docs.superblocks.com/development-lifecycle/source-control/) for more information.
 
@@ -8,20 +8,20 @@ See the [Source Control documentation](https://docs.superblocks.com/development-
 
 <!-- AUTO-DOC-DESCRIPTION:START - Do not remove or modify this section -->
 
-Deploy Applications, Workflows, and Scheduled Jobs in Superblocks
+Deploy Applications, Workflows, and Scheduled Jobs in Prod AI
 
 <!-- AUTO-DOC-DESCRIPTION:END -->
 
 ## Usage
 
 ```yaml
-name: Deploy Applications, Workflows, and Scheduled Jobs in Superblocks
+name: Deploy Applications, Workflows, and Scheduled Jobs in Prod AI
 on: [deploy]
 
 jobs:
   superblocks-deploy:
     runs-on: ubuntu-latest
-    name: Deploy in Superblocks
+    name: Deploy in Prod AI
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -41,7 +41,7 @@ You can also pin to a [specific release version](https://github.com/superblockst
 
 ### EU region
 
-If your organization uses Superblocks EU, set the `domain` to `eu.superblocks.com` in the `Deploy` step.
+If your organization uses Prod AI EU, set the `domain` to `eu.superblocks.com` in the `Deploy` step.
 
 ```yaml
       ...
@@ -58,12 +58,12 @@ If your organization uses Superblocks EU, set the `domain` to `eu.superblocks.co
 
 <!-- AUTO-DOC-INPUT:START - Do not remove or modify this section -->
 
-| INPUT  |  TYPE  | REQUIRED |         DEFAULT         |                                                                 DESCRIPTION                                                                  |
-|--------|--------|----------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| domain | string |  false   | `"app.superblocks.com"` |                                              The Superblocks domain where resources are hosted                                               |
-|  path  | string |  false   |          `"."`          | The relative path from repo root to the Superblocks root directory. This is where the ~.superblocks/superblocks.json config file is located. |
-|  sha   | string |  false   |        `"HEAD"`         |                                                          Commit to deploy changes for                                                          |
-| token  | string |   true   |                         |                                                     The Superblocks access token to use                                                      |
+| INPUT  |  TYPE  | REQUIRED |         DEFAULT         |                                                               DESCRIPTION                                                                |
+|--------|--------|----------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| domain | string |  false   | `"app.superblocks.com"` |                                              The Prod AI domain where resources are hosted                                               |
+|  path  | string |  false   |          `"."`          | The relative path from repo root to the Prod AI root directory. This is where the ~.superblocks/superblocks.json config file is located. |
+|  sha   | string |  false   |        `"HEAD"`         |                                                        Commit to push changes for                                                        |
+| token  | string |   true   |                         |                                                     The Prod AI access token to use                                                      |
 
 <!-- AUTO-DOC-INPUT:END -->
 
