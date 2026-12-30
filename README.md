@@ -1,6 +1,6 @@
 # deploy-action
 
-This repo contains the GitHub Action that can be used to deploy Superblocks resources from a connected GitHub repo to Superblocks.
+This GitHub Action deploys resources from a connected GitHub repo to Prod AI.
 
 See the [Source Control documentation](https://docs.superblocks.com/development-lifecycle/source-control/) for more information.
 
@@ -41,7 +41,7 @@ You can also pin to a [specific release version](https://github.com/superblockst
 
 ### EU region
 
-If your organization uses Superblocks EU, set the `domain` to `eu.superblocks.com` in the `Deploy` step.
+If your organization uses Prod AI EU, set the `domain` to `eu.superblocks.com` in the `Deploy` step.
 
 ```yaml
       ...
