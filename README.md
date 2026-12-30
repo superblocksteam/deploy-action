@@ -6,11 +6,7 @@ See the [Source Control documentation](https://docs.superblocks.com/development-
 
 ## Description
 
-<!-- AUTO-DOC-DESCRIPTION:START - Do not remove or modify this section -->
-
 Deploy Applications, Workflows, and Scheduled Jobs in Prod AI
-
-<!-- AUTO-DOC-DESCRIPTION:END -->
 
 ## Usage
 
@@ -56,19 +52,13 @@ If your organization uses Prod AI EU, set the `domain` to `eu.superblocks.com` i
 
 ## Inputs
 
-<!-- AUTO-DOC-INPUT:START - Do not remove or modify this section -->
-
 | INPUT  |  TYPE  | REQUIRED |         DEFAULT         |                                                               DESCRIPTION                                                                |
 |--------|--------|----------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | domain | string |  false   | `"app.superblocks.com"` |                                              The Prod AI domain where resources are hosted                                               |
 |  path  | string |  false   |          `"."`          | The relative path from repo root to the Prod AI root directory. This is where the ~.superblocks/superblocks.json config file is located. |
-|  sha   | string |  false   |        `"HEAD"`         |                                                        Commit to push changes for                                                        |
+|  sha   | string |  false   |        `"HEAD"`         |                                                       Commit to deploy changes for                                                       |
 | token  | string |   true   |                         |                                                     The Prod AI access token to use                                                      |
-
-<!-- AUTO-DOC-INPUT:END -->
 
 ## Outputs
 
-<!-- AUTO-DOC-OUTPUT:START - Do not remove or modify this section -->
 No outputs.
-<!-- AUTO-DOC-OUTPUT:END -->
