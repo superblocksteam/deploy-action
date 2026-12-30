@@ -39,7 +39,7 @@ if [ -n "$changed_files" ]; then
     superblocks --version
 
     # Login to Superblocks
-    printf "\nLogging in to Superblocks...\n"
+    printf "\nLogging in to Prod AI...\n"
     superblocks config set domain "$SUPERBLOCKS_DOMAIN"
     superblocks login -t "$SUPERBLOCKS_TOKEN"
 else
